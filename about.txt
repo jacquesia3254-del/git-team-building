@@ -1,5 +1,7 @@
-In about.txt:
-My name is [Jackson Jackie].
-I am learning how to use Git for version control
-and GitHub for hosting and sharing my projects.
-I turly enjoy learning new things.
+Project summary:
+A personal webpage about Jackson Jackie's first Git project and goals for learning software development.
+
+Technologies:
+HTML and CSS for the webpage, Git for version control, and GitHub for sharing projects.
+
+I am learning how to use Git and GitHub, and I truly enjoy learning new things.

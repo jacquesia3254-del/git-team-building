@@ -2,15 +2,47 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Git Practice</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to "Jackson Jackie's" First Git Project</h1>
-    <p>I am learning Git and GitHub.</p>
-    <h2>My Git Learning Journey</h2>
-    <p> I can now track changes using Git</p>
-    <p>What I hope to learn about software development is how to turn ideas into something real through technology. As someone who is still growing my computer skills, I want to gain a better understanding of how websites, applications, and software are created, how the different programming languages work together, and how to solve problems along the way. I also want to become more confident using tools like Git and GitHub, writing code, and working with other developers. My goal is to build skills that will allow me to create projects of my own, continue growing professionally, and eventually use what I learn to help others and bring my ideas to life.
-</p>
+    <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Jackson Jackie's Git project home">JJ<span>.</span></a>
+        <p class="header-note">A first Git project</p>
+        <a class="header-link" href="#journey">My learning journey <span aria-hidden="true">&#8599;</span></a>
+    </header>
+
+    <main id="home">
+        <section class="welcome" aria-labelledby="welcome-title">
+            <div class="welcome-inner">
+                <p class="eyebrow">Learning by building</p>
+                <h1 id="welcome-title">Welcome to<br><span>Jackson Jackie’s</span><br>first Git project.</h1>
+                <p class="welcome-copy">I am learning Git and GitHub, one commit at a time.</p>
+                <a class="welcome-link" href="#journey">Read my story <span aria-hidden="true">&#8595;</span></a>
+            </div>
+            <div class="welcome-aside" aria-hidden="true">
+                <span class="aside-number">01</span>
+                <span class="aside-rule"></span>
+                <span class="aside-label">The beginning<br>of something</span>
+            </div>
+        </section>
+
+        <section class="journey" id="journey" aria-labelledby="journey-title">
+            <div class="journey-heading">
+                <p class="eyebrow">Curiosity in progress</p>
+                <h2 id="journey-title">My Git learning journey</h2>
+            </div>
+            <div class="journey-copy">
+                <p class="milestone"><span class="milestone-dot" aria-hidden="true"></span>I can now track changes using Git.</p>
+                <p>What I hope to learn about software development is how to turn ideas into something real through technology. As someone who is still growing my computer skills, I want to gain a better understanding of how websites, applications, and software are created, how the different programming languages work together, and how to solve problems along the way. I also want to become more confident using tools like Git and GitHub, writing code, and working with other developers. My goal is to build skills that will allow me to create projects of my own, continue growing professionally, and eventually use what I learn to help others and bring my ideas to life.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Made with curiosity by Jackson Jackie</p>
+        <a href="#home">Back to top <span aria-hidden="true">&#8593;</span></a>
+    </footer>
 </body>
 </html>
